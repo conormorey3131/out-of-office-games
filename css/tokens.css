@@ -1,0 +1,50 @@
+/* Out of Office Games — brand tokens
+   Source: brand-guidelines-v1.0-nov-2026.pdf (v1.0, Nov 2026, nicandcodesign).
+   Pages: colour 32-35 (fluid 35-40), type 42-45, logo 15-30.
+   Prep only. Not a finished design. Do not add colours/fonts not in the PDF. */
+:root {
+  /* Primary palette (p32) */
+  --oog-soft-linen:   #EEEFE8; /* RGB 238,239,232  CMYK 4,2,6,0 */
+  --oog-orange:       #FE5E4E; /* RGB 254,94,78    CMYK 0,74,63,0 */
+  --oog-carbon-black: #242424; /* RGB 36,36,36     CMYK 71,65,64,67 */
+  --oog-accent:       #00E5D1; /* shown as a small swatch only; use sparingly */
+
+  /* Secondary palette (p33) */
+  --oog-ash-grey:     #BFCCAF; /* RGB 191,204,175  CMYK 23,9,30,0 */
+  --oog-sky-blue:     #A9C2E0; /* RGB 169,194,224  CMYK 29,13,2,0 */
+  --oog-graphite:     #313235; /* RGB 49,50,53     CMYK 71,64,58,51 */
+
+  /* Tints: the PDF shows 20/40/60/80% steps for each palette colour (p32-33).
+     Use color-mix so the steps stay tied to the base colours. */
+  --oog-orange-80: color-mix(in srgb, var(--oog-orange) 80%, transparent);
+  --oog-orange-60: color-mix(in srgb, var(--oog-orange) 60%, transparent);
+  --oog-orange-40: color-mix(in srgb, var(--oog-orange) 40%, transparent);
+  --oog-orange-20: color-mix(in srgb, var(--oog-orange) 20%, transparent);
+
+  /* Gradient (p34): #FE5E4E top-left to #ED142E bottom-right */
+  --oog-red-deep: #ED142E;
+  --oog-gradient: linear-gradient(135deg, #FE5E4E 0%, #ED142E 100%);
+  /* Gradient (Fluid) p35-40 is a raster artwork, not a CSS formula.
+     Use the extracted files in brand-assets/gradient-fluid/ (light and dark versions). */
+
+  /* Type (p42-45) */
+  --oog-font-head: "Orbitron", system-ui, sans-serif;            /* primary: headlines */
+  --oog-font-body: "DIN 2014", "Barlow", system-ui, sans-serif;  /* secondary: PDF uses DIN 2014; Barlow is the PDF-approved fallback */
+  --oog-font-mono: "DM Mono", ui-monospace, monospace;           /* tertiary: labels, buttons, small details */
+
+  /* Type hierarchy, from p45 sample (line-box heights in the PDF, ratio to body):
+     H1 Orbitron Regular, orange on Carbon  ~2.3x body
+     Intro DIN Bold, light on dark          ~1.08x body
+     Body DIN Light/Regular                 1x
+     CTA DM Mono Medium, UPPERCASE, outlined pill in orange  ~0.77x body
+     Approximate only: measured from text boxes, not a spec sheet. */
+  --oog-step-h1: clamp(2.25rem, 5vw + 1rem, 4.5rem);
+  --oog-step-intro: 1.125rem;
+  --oog-step-body: 1rem;
+  --oog-step-cta: 0.8125rem;
+
+  /* Logo clear space (p29): exclusion zone = height of the "O" of the wordmark on all sides. */
+}
+/* Google Fonts (free): Orbitron, Barlow, DM Mono.
+   https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Barlow:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap
+   DIN 2014 is a commercial font (ParaType). Only use it if Conor/Cian hold a web licence. */
