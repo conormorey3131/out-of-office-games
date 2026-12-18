@@ -1,0 +1,25 @@
+.callTeam{display:inline-block;font-size:15px;text-underline-offset:4px;font-weight:700;color:inherit;text-decoration:underline}
+.intro>.callTeam{margin-top:16px;color:white;background:#0009;padding:5px 9px}
+.callTeam:hover{color:#ff6755}
+main .download+.callTeam{display:block;width:fit-content;margin-top:12px}
+footer .callTeam{display:block;margin:10px 0}
+@media(max-width:480px){.hero .actions .btn{font-size:clamp(11px,3.3vw,14px);padding-inline:9px}.intro>.callTeam{font-size:14px;margin-top:8px}}
+.companyChoices{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:26px 4px 0;max-width:510px;container-type:inline-size}
+.companyChoices .btn{flex:1 1 max-content;min-height:50px;padding:12px 15px;white-space:nowrap;font-size:.88rem;letter-spacing:.025em;margin:0}
+.companyTalk{display:flex;align-items:center;gap:2px 14px;flex-wrap:wrap;width:100%}
+.companyTalk .callTeam{margin:0;padding:8px 0}
+.companyTalk span{font-size:.875rem;color:#c5c5c5}
+.companyChoices a:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
+#team-requirements,#companies{scroll-margin-top:85px}
+#companies h3:first-child{margin-top:0}
+.teamRules{font-weight:bold;text-underline-offset:4px}
+.teamRules:hover{color:var(--coral)}
+.page-companies .closing .companyChoices{margin:0;flex:0 1 465px}
+.page-companies .closing .companyChoices .btn{flex:1 1 max-content}
+.page-companies .closing .companyChoices .line{background:transparent;color:black;border-color:black}
+.page-companies .closing .companyChoices .line:hover{background:white;border-color:white}
+.page-companies .closing .companyTalk span{color:#191919}
+.page-companies .closing .callTeam:hover{color:black;text-decoration-thickness:3px}
+@container(max-width:385px){.companyChoices .btn{flex-basis:100%}.companyTalk{flex-direction:column;gap:0}.companyTalk .callTeam{padding-bottom:0}}
+@media(max-width:990px){.page-companies .closing{flex-direction:column;text-align:center}.page-companies .closing .companyChoices{flex:auto;width:min(100%,465px)}.page-companies .closing .companyTalk{justify-content:center}}
+.companyTalk .callTeam{min-height:44px;display:inline-flex;align-items:center}

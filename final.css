@@ -1,0 +1,30 @@
+/* The Grand Final */
+.showdown{--angle:polygon(21% 0,100% 0,100% 100%,0 100%);position:relative;isolation:isolate;overflow:hidden;background:#101010;color:white;scroll-margin-top:78px;border-block:1px solid #333;padding-block:clamp(54px,5.2vw,112px)}
+.showdown .finalCopy{position:relative;width:50%;z-index:1}
+.finalKicker{display:flex;align-items:center;gap:14px;color:#fff;font-size:clamp(.76rem,1.05vw,1.15rem)}
+.finalKicker:before{content:"";width:48px;height:24px;transform:skew(-12deg);background:repeating-conic-gradient(var(--coral) 0 25%,transparent 0 50%) 0 0/16px 16px}
+.showdown h2{font-size:clamp(64px,8.35vw,176px);line-height:.86;letter-spacing:-.02em;margin:.23em 0}
+.showdown h2 em{display:block;color:var(--coral)}
+.showdown h3{font:normal clamp(25px,2.65vw,60px)/1.08 Race,Impact,sans-serif;text-transform:uppercase;margin:0 0 .58em}
+.showdown p{max-width:45ch;line-height:1.5;margin:0 0 1em;color:#e5e5e5}
+.showdown .result{font-size:.92em;color:#c6c6c6;margin:0}
+.finalArt{position:absolute;inset:0 0 0 50%;background:var(--coral) var(--pattern);background-blend-mode:soft-light;clip-path:var(--angle);display:grid;place-items:center;padding-left:4%}
+.finalArt:before{content:"";position:absolute;inset:0;background:#111;clip-path:polygon(23% 0,24% 0,3% 100%,2% 100%)}
+.finalArt svg{height:100%;width:92%;position:absolute;right:0;max-height:43vw}
+.finishLine{margin-top:1.5em;display:flex;gap:12px;align-items:center;font:normal clamp(18px,1.7vw,34px)/1 Race,Impact,sans-serif;text-transform:uppercase;color:#fff;max-width:24em}
+.finishLine i{position:relative;flex:1;background:repeating-linear-gradient(90deg,var(--coral) 0 9px,transparent 9px 14px);height:3px;min-width:30px}
+.finishLine i:after{content:"";position:absolute;right:0;top:-5px;width:10px;height:10px;transform:rotate(45deg);border:solid var(--coral);border-width:3px 3px 0 0}
+.showdown.teaser h2{font-size:clamp(46px,6.6vw,146px)}
+.showdown.teaser a{font-weight:bold;text-underline-offset:5px;text-decoration-color:var(--coral);text-decoration-thickness:2px}
+.showdown.teaser a:hover{color:var(--coral)}
+@media(max-width:740px){
+ .showdown{padding:0 0 36px;display:flex;flex-direction:column}
+ .finalArt{position:relative;inset:auto;clip-path:polygon(0 0,100% 0,100% 86%,0 100%);height:62vw;padding:0;order:-1}
+ .finalArt:before{display:none}
+ .finalArt svg{width:100%;max-height:none;bottom:4%}
+ .showdown .finalCopy{width:100%;padding:20px 6% 0}
+ .showdown h2,.showdown.teaser h2{font-size:14vw}
+ .showdown h2 em{display:inline}
+ .showdown h3{font-size:clamp(22px,6.65vw,40px)}
+ .finishLine{gap:9px}
+}
