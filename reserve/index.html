@@ -1,0 +1,60 @@
+<!doctype html>
+<html data-mode="test" lang="en-IE">
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register your team | Out of Office Games | Aviva Stadium, Dublin · 30 April 2027</title>
+<meta name="description" content="Register your company for the Out of Office Games. Pay by invoice and confirm your teammates later."><link rel="stylesheet" href="../entry.css?v=15"><script src="../address.js?v=1"></script><script defer src="../entry.js?v=37"></script>
+<link rel="icon" href="../mark.png">
+<link rel="stylesheet" href="../cause.css?v=2"><body id="top" class="page-reserve">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2q0-4 4-4h6q4 0 4 4v2M16 4a4 4 0 0 1 0 8m2 3q4 0 4 4v2"/></symbol>
+</svg>
+<header><a href="../"><img src="../mark.png" width="38" alt="">Out of Office Games</a><nav><a href="../registered/">Already registered? ↗</a></nav></header>
+<main><section id="entry" class="split">
+<div class="intro"><img src="../logo.png" width="146" alt="Out of Office Games">
+<div><small>Aviva Stadium, Dublin</small>
+<h1>Register<br><em>your team.</em></h1>
+<strong>Friday 30 April 2027 · 12:00 – 16:30</strong>
+<p>Book six places now. Add names later.</p></div></div>
+<div class="booking">
+<div class="entryCause"><i class="llStamp" role="img" aria-label="Proudly supporting LauraLynn, Ireland’s Children’s Hospice"></i><div><strong>Supporting LauraLynn</strong><p>Your entry helps raise funds for Ireland’s Children’s Hospice. Extra fundraising is optional.</p></div></div>
+<form id="signup" method="post" action="../api/register">
+<div class="test"><b>Registration test</b> · Use fictional details only. No emails, live bookings or invoices.</div>
+<a id="resume" hidden>Resume your last test booking →</a><div class="stage"><small id="progress">Step 1 of 2</small><h2 id="heading" tabindex="-1">Company details</h2></div>
+<div class="stepTrack" aria-hidden="true"><i></i><i></i></div><fieldset id="companyFields">
+<p class="bookingNote"><strong>Register now, add your teammates later.</strong> Use your private team link to invite teammates to enter their names and details online.</p>
+<div class="pair"><label>Company name<input name="company" required maxlength="120" autocomplete="organization"></label>
+<label>Sector<input name="sector" list="sectors" required maxlength="90" placeholder="Choose or type"></label>
+<datalist id="sectors"><option>Technology</option><option>Financial services</option><option>Construction</option><option>Healthcare</option><option>Professional services</option><option>Pharmaceuticals</option><option>Hospitality</option><option>Retail</option><option>Public sector</option></datalist></div>
+<div class="pair teamChoice"><div><div id="oneTeam"><b>1 team · 6 places</b><button type="button" class="useContact" id="multi">Add more teams</button></div><div id="countEdit" hidden><label for="teams">Number of teams</label><div class="stepper"><button type="button" id="less" aria-label="Remove one team">−</button><input id="teams" aria-describedby="teamHint" inputmode="numeric" type="number" min="1" max="100" required value="1" name="teams"><button type="button" id="more" aria-label="Add one team">+</button></div><span class="under" id="teamHint" aria-live="polite"></span></div></div><label>Contact name<input name="contact" required maxlength="100" autocomplete="name"></label></div>
+<div class="pair"><label>Work email<input type="email" name="email" required maxlength="180" autocomplete="email"></label>
+<label>Confirm work email<input type="email" name="confirmEmail" required maxlength="180" autocomplete="off" spellcheck="false"></label></div>
+<span class="under workNote">We’ll email you a private booking link. Open it to share a separate invitation with each team.</span><div><label>Phone number<input type="tel" name="phone" required maxlength="35" autocomplete="tel"></label></div>
+</fieldset>
+<fieldset id="billing" hidden disabled><p id="review"></p>
+<label class="tick"><input type="checkbox" id="same" checked>Use company name for billing</label>
+<label id="entityLabel" hidden>Billing company name<input name="entity" required maxlength="150" disabled></label>
+<label>Billing address<textarea name="address" required rows="3" maxlength="300" autocomplete="billing street-address"></textarea></label>
+<div><p class="bookingNote" id="invoiceNote">Enter the email for your company’s payments or finance department. We’ll send them one invoice and copy you.</p>
+<label>Billing email<input aria-describedby="invoiceNote invoiceCopy" name="accounts" type="email" maxlength="180" required></label><button class="useContact" id="useContact" type="button">Use my work email</button><span class="under" id="invoiceCopy" aria-live="polite"></span></div>
+<label>Purchase order number (optional)<input name="po" maxlength="80"></label>
+<p>Pay within 30 days of the invoice date or by 16 April 2027, whichever comes first. If you book on or after 16 April, payment is due immediately.</p>
+<div class="test">Test only. A live booking commits your company to the full fee on confirmation. Company cancellations are non-refundable. No payment or reservation is made in this preview.</div><label class="tick"><input type="checkbox" required name="agree"><span>I am authorised to book for my organisation and accept the <a href="../corporate-terms/" target="_blank" rel="noopener">corporate booking terms</a>.</span></label><label class="tick"><input type="checkbox" required name="privacy"><span>I acknowledge receipt of the <a href="../privacy-notice/" target="_blank" rel="noopener">privacy notice</a>.</span></label>
+</fieldset>
+<output id="summary" aria-live="polite"></output>
+<p id="problem" role="alert"></p><a id="findBooking" hidden href="../recover/?type=booking">Get my existing booking link →</a>
+<div class="controls"><button id="back" type="button" hidden>Back</button><button type="submit" class="btn"><span id="next">Continue to billing →</span></button></div>
+</form>
+<div id="done" hidden tabindex="-1"><div class="finishBanner"><small>Test booking confirmed</small><h2>You're <em>in!</em></h2></div>
+<p id="receipt"></p><p id="nextStep"></p>
+<a class="btn" id="manage"><span>Manage your teams →</span></a>
+<div class="confirmationDetails"><strong id="reference"></strong><p id="destination"></p><p>Preview only. No payment or live booking has been made.</p></div>
+<div class="receiptActions"><button id="print" type="button">Print confirmation</button><a href="../reserve/?new=1">Start another test</a></div></div>
+
+<details class="info"><summary>Booking deadlines &amp; payment</summary>
+<p>Complete your team line-up by 16 April 2027. If you book online on 17 or 18 April, you have 24 hours to add your teammates. Online bookings close at the end of 18 April, Irish time.</p>
+<p>One invoice covers all teams in your booking. You can add a purchase order number when you enter your billing details.</p><p>Pay within 30 days of the invoice date or by 16 April 2027, whichever comes first. If you book on or after 16 April, payment is due immediately.</p>
+</details><details class="info"><summary>Supporting LauraLynn</summary><p>Redline donates a share of event profits to LauraLynn, Ireland’s Children’s Hospice. Additional fundraising is optional.</p></details>
+</div></section></main><footer><a href="../"><img src="../badge.png" width="82" alt="Out of Office Games home"></a><div>Delivered by Redline Events<br><a href="mailto:Info@redlineevents.ie">Info@redlineevents.ie</a></div><a class="download" href="../Out-of-Office-Games-2027.pdf" download>Download the company brochure (PDF)</a><a class="partnerlink" href="../partnerships/">Partnership Opportunities</a></footer></body></html>
