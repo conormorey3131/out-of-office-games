@@ -1,0 +1,27 @@
+#availability{margin-top:20px;padding:16px;background:#f2f4f3;border-radius:9px}
+#availability.restricted{background:#fff1eb;border-left:4px solid var(--red)}
+#availability .slots{margin:10px 0}
+#availability .row span,#availability p{font-size:14px}
+#availability.restricted p{font-weight:bold;color:#802716}
+#personal{gap:15px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+#personal>div:first-child h3{padding:0 0 5px;border:0}
+#personal .rules{margin:0;color:#505459}
+#personal .rules p{margin-top:8px}
+#personal .rules summary{font-size:14px;cursor:pointer}
+#personal .pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+#personal select{min-width:0;max-width:100%;text-overflow:ellipsis}
+#fit.problem,#fit.fits{padding:12px 14px;border-radius:7px;font-weight:bold}
+#fit.problem{color:#89271e;background:#ffe8e2}
+#fit.fits{background:#ddf6e8;color:#11573f}
+#joinDetails[hidden]{display:none}
+#joinDetails{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;border:0;padding:0}
+#joinDetails legend{font-size:21px;padding:18px 0 12px;width:100%;border-top:1px solid var(--line)}
+#joinDetails button:disabled{cursor:wait}
+@media(max-width:820px){.join .poster{min-height:180px;padding:18px 22px}.join .poster h1{font-size:48px;margin:9px 0}.join .poster br{display:none}.join .poster h1 em:before{content:' '}.join .poster h2{font-size:20px}.join .formbox{padding:20px}.join .poster p{margin-top:4px}.join .formbox h2{font-size:38px}.join .formbox>p{font-size:14px}#availability{margin-top:14px;padding:13px}}
+@media(max-width:540px){#personal .pair{grid-template-columns:minmax(0,1fr);gap:10px}.join .poster{min-height:150px}.join .poster h1{font-size:40px}}
+#personal select,#personal input{font-size:16px}
+#personal .check{min-height:44px}
+#personal .media{min-width:0}
+.ticketBody strong,.ticketBody p{overflow-wrap:anywhere}
+.join .ticket:focus{outline:none}
+@media(max-width:540px){.join .formbox>p,#personal .note,#personal .check{font-size:16px}.join .poster p{font-size:14px}.join .poster h2{overflow-wrap:anywhere}#personal .actions{gap:8px}}
