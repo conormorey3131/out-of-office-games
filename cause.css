@@ -1,0 +1,49 @@
+.causeMark{display:flex;align-items:center;margin-left:auto;gap:12px}
+
+
+.entryCause{display:flex;align-items:center;gap:clamp(14px,2vw,28px);padding-bottom:18px;border-bottom:1px solid #dedede;margin-bottom:22px}
+
+.entryCause strong{display:block;font-size:18px;line-height:1.2}
+.entryCause p{font-size:14px;line-height:1.45;color:#47494b;margin:4px 0 0}
+#oneTeam:not([hidden]){display:flex;flex-direction:column;align-items:flex-start}
+#oneTeam b{font-size:18px}
+#oneTeam .useContact{color:#aa3528}
+#entry.confirmed .intro{background:linear-gradient(#0009,transparent 28%),url(athlete.png) center 31%/cover #090909;min-height:540px}
+.confirmed .intro>div,.join .celebrate:before{display:none}
+.join .celebrate{background:linear-gradient(90deg,#090909 0%,#090909ed 36%,transparent 66%),url(athlete.png) right 31%/56% auto no-repeat #090909;text-align:left;padding:30px 6%;min-height:268px}
+.join .celebrate img{width:76px;margin:0 0 19px}
+.join .celebrate h1{font-size:clamp(40px,11vw,74px)}
+.join .ticketBody .thanks,.join .formbox .joinDate{font-weight:bold;color:#222}
+@media(max-width:950px){
+ header .wrap>span{display:none}
+ header .wrap{gap:10px}
+ header .causeMark{gap:4px;flex-direction:column}
+
+}
+@media(max-width:850px){
+ #entry.confirmed .intro{display:none}
+ #done .finishBanner{background:linear-gradient(90deg,#090909 0%,#090909ed 35%,transparent 65%),url(athlete.png) right 31%/56% auto no-repeat #090909;color:white;padding:6%;border-radius:8px;min-height:clamp(164px,40vw,260px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;margin-bottom:24px}
+ #done .finishBanner small,.join .celebrate small{max-width:50%;font-size:11px;line-height:1.4;color:#fff}
+ #done .finishBanner h2{font-size:clamp(36px,11vw,68px);margin:10px 0 0}
+}
+@media(max-width:540px){
+ header .wrap{gap:6px;padding:10px 0}
+ header .wrap>img:not([src="/mark.png"]){width:22%;height:auto}
+ header .wrap>small{font-size:10px;padding:4px 5px;letter-spacing:0}
+ header .wrap>strong{font-size:14px;max-width:90px}
+
+
+ .entryCause{gap:14px;margin-bottom:16px;padding-bottom:14px}
+ .entryCause p{font-size:13px}
+ .entryCause strong{font-size:16px}
+ .join .celebrate{min-height:180px;padding:18px 5%}
+ .join .celebrate img{width:50px;margin-bottom:10px}
+ .join .celebrate small{display:block}
+}
+
+/* Top colour badge in the supplied 495 × 769 artwork. */
+.llStamp{display:block;flex:none;width:90px;aspect-ratio:1;border-radius:50%;background:#82c7ed url(lauralynn-support.webp) 53.1% 12.45%/155.66% auto no-repeat}
+
+.entryCause .llStamp{width:clamp(86px,8vw,110px)}
+header .causeMark .llStamp{width:82px;margin:0}
+@media(max-width:540px){header .causeMark .llStamp{width:74px}.entryCause .llStamp{width:82px}}

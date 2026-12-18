@@ -1,0 +1,38 @@
+@font-face{font-family:Work;src:url(body.ttf)}@font-face{font-family:Work;src:url(strong.ttf);font-weight:bold}@font-face{font-family:Race;src:url(bold.ttf)}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#f3f4f4;color:#121314;font:15px/1.45 Work,Arial,sans-serif;--red:#ff6553}
+header,footer,header a,nav,.controls,.stage,.receiptActions,output{display:flex;align-items:center;gap:16px;justify-content:space-between}
+header,footer{background:#101112;color:white;padding:16px max(5%,(100vw - 1180px)/2);font-weight:bold}
+a{color:inherit;text-underline-offset:3px}header a{text-decoration:none;font-size:18px}nav a,footer{font-size:13px}header a:hover,footer a:hover{color:var(--red)}
+main{padding:clamp(20px,4vw,60px) 4%}.split{max-width:1120px;margin:auto;background:white;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:42% 58%;box-shadow:0 12px 40px #15181b0d}
+.intro{background:linear-gradient(180deg,#10030655,transparent 28%,#090a0bcc 63%,#090a0b 100%),url(ropes.png) center top/cover;color:white;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,48px);gap:130px}
+small{font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:bold}.intro small:before{content:'';display:inline-block;width:25px;height:4px;background:var(--red);margin:0 10px 3px 0}
+h1,#done h2{font:normal clamp(60px,7vw,100px)/.93 Race;text-transform:uppercase;margin:16px 0 22px}em{color:var(--red);font-style:normal}.intro p{margin:8px 0 0;color:#ddd}
+.booking{padding:clamp(24px,3.3vw,50px);min-width:0;align-self:center;overflow-wrap:anywhere}
+.test,#review,.confirmationDetails{font-size:13px;padding:12px 14px;background:#fff0eb;border-left:3px solid var(--red);margin:0}
+.stage{margin:22px 0}.stage h2{order:-1;font-size:clamp(23px,2.1vw,32px);line-height:1.12;letter-spacing:-.04em;margin:0}.stage small{white-space:nowrap;color:#555}
+fieldset{padding:0;margin:0;border:0;min-width:0;display:grid;gap:17px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}label,.pair>*{min-width:0}label{font-weight:bold;font-size:14px;display:block}
+input,textarea,button{font:normal 16px Work,Arial,sans-serif;color:inherit;background:white}
+input,textarea,.stepper{width:100%;border:1px solid #c8cdd0;border-radius:7px;padding:12px;margin:6px 0 0;min-width:0;height:47px}textarea{height:80px;resize:vertical}
+.stepper{display:flex;padding:0;overflow:hidden}.stepper input{margin:0;text-align:center;padding:0;border:0;height:100%;appearance:textfield;outline-offset:-3px}.stepper input::-webkit-inner-spin-button{appearance:none}.stepper button{font-size:23px;background:#f3f4f4;min-width:45px;padding:0}
+button,.btn{border:none;cursor:pointer;font-weight:bold}button:disabled{opacity:.5;cursor:default}.tick{display:flex;gap:10px;font-weight:normal}.tick input{flex:none;width:19px;height:19px;margin:0;accent-color:black}fieldset p{font-size:14px;margin:0}
+output{padding:17px;margin:24px 0 14px;background:#f3f4f4;border-radius:8px;font-size:13px}output b{font-size:15px}output strong{text-align:right;font-size:22px;letter-spacing:-.035em}output small{display:block;font-size:10px;color:#565c61}
+.btn{background:var(--red);font-size:16px;border-radius:8px;text-align:center;display:block;padding:16px;flex:1;text-decoration:none}.btn:hover,.stepper button:enabled:hover{background:#ff826e}#problem{color:#a62315}#problem:empty{display:none}.info{font-size:14px;margin-top:22px}summary{cursor:pointer;font-weight:bold}#resume{display:block;margin-top:15px}#signup,#done{scroll-margin:20px}.confirmationDetails,.receiptActions{margin-top:24px}footer{flex-wrap:wrap;font-weight:normal}
+@media(max-width:850px){.split{display:block;border-radius:0}main{padding:0}.intro{gap:0;background-position:center 25%;background-image:linear-gradient(90deg,#090909f5,#09090980 65%,#0001),url(ropes.png)}.intro img{display:none}.intro p{font-size:14px}.booking{max-width:670px;margin:auto;padding:24px 5%}header{flex-wrap:wrap;gap:10px}nav{gap:18px}h1{margin:10px 0;font-size:56px}footer img{display:none}}
+@media(max-width:540px){.pair{grid-template-columns:1fr}header a{gap:10px;font-size:16px}header img{width:30px}nav a{font-size:13px}.stage small{font-size:10px}output{flex-wrap:wrap;padding:12px;gap:8px}output strong{font-size:18px}output b{font-size:13px}output{font-size:11px}.intro{padding:20px 5%}.confirmed .intro{display:none}}
+@media print{header,footer,.intro,.receiptActions,.info,.btn{display:none}.split{display:block;box-shadow:none}}
+.intro img{mix-blend-mode:screen}.intro{isolation:isolate}
+body{font-size:16px}.stage{margin:18px 0 10px}.stage small{font-size:12px}
+.stepTrack{display:flex;gap:6px;margin-bottom:20px}.stepTrack i{height:5px;border-radius:4px;flex:1;background:#e6e8ea}.stepTrack i:first-child,.isBilling .stepTrack i{background:var(--red)}
+.under{display:block;color:#545b60;font-size:14px;line-height:1.4;margin-top:6px}.workNote{margin-top:-10px}
+#review{background:#f4f5f6;font-weight:bold;font-size:15px}
+.useContact{background:none;text-decoration:underline;text-underline-offset:3px;padding:8px 0;font-size:14px;min-height:44px}
+#findBooking{display:inline-block;margin-bottom:14px;font-weight:bold}
+#summary{font-size:14px;gap:12px}#summary b{font-size:15px}#summary small{font-size:12px}
+:focus-visible{outline:3px solid #12639c;outline-offset:3px}
+@media(max-width:540px){.intro h1{font-size:clamp(38px,11vw,56px)}.intro h1 br{display:none}.intro h1 em:before{content:' '}.intro strong{font-size:14px}header{padding:10px 4%;gap:6px}header>a{font-size:14px;max-width:145px;line-height:1.1}header nav a{font-size:13px;padding:10px 0}#summary{flex-wrap:wrap}#summary strong{flex:auto;text-align:left}.isBilling .controls{flex-direction:column-reverse;align-items:stretch;gap:8px}.controls button{min-height:46px}.test{font-size:14px}.stage h2{font-size:21px}}
+#summary strong{font-size:20px;white-space:nowrap}#summary strong small{font:normal 14px/1.5 Work,sans-serif;letter-spacing:0;text-transform:none}
+
+fieldset .bookingNote{border-left:4px solid var(--red);padding:12px 16px;background:#f4f5f6;line-height:1.5;font-size:15px}
+.bookingNote strong{display:block;color:#111}
+#invoiceNote{margin-bottom:14px}
+#invoiceCopy{overflow-wrap:anywhere}

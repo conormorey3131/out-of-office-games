@@ -2,11 +2,12 @@
 // links on the known booking host receive the invitation, always as a fragment.
 const meetingStore='ooog.meeting.2026-12-17'
 const meetingEnd=Date.parse('2026-12-18T12:00:00Z')
-const registrationUrl='https://ooog-registration-preview.warmarbor2.chatgpt.site/reserve/'
+const registrationUrl='reserve/' // local mirror: registration page is now inside this site, resolved against the site root
+const siteRoot=new URL(document.currentScript.src).href.replace(/site\.js.*$/,'')
 let meetingCode='',meetingVersion=0
 function registrationHref(href){
  const u=new URL(href)
- if(u.origin+u.pathname===registrationUrl){
+ if(u.origin===location.origin&&u.pathname===new URL(registrationUrl,siteRoot).pathname){
   u.hash=meetingCode&&Date.now()<meetingEnd?'demo='+meetingCode:''
  }
  return u.href
@@ -27,7 +28,7 @@ async function refreshMeeting(){
   if(meetingCode)sessionStorage.setItem(meetingStore,meetingCode)
   else sessionStorage.removeItem(meetingStore)
  }catch{}
- document.querySelectorAll('a[href^="'+registrationUrl+'"]').forEach(a=>{a.href=registrationHref(a.href)})
+ document.querySelectorAll('a[href]').forEach(a=>{const u=new URL(a.href);if(!(u.origin===location.origin&&u.pathname===new URL(registrationUrl,siteRoot).pathname))return;a.href=registrationHref(a.href)});
 }
 window.addEventListener('pageshow',refreshMeeting)
 window.addEventListener('hashchange',refreshMeeting)
@@ -52,7 +53,8 @@ if(companyCount){
   document.getElementById('placeCount').textContent=n?(6*n)+' places':'Choose on the form'
   book.href=registrationHref(target+(n>1?'?teams='+n:n?'':'?multiple=1'))
   book.querySelector('span').textContent=n>1?'Register '+n+' teams →':n?'Register a team →':'Choose team count →'
-  document.querySelectorAll('a[href^="'+registrationUrl+'"]').forEach(link=>{
+  document.querySelectorAll('a[href]').forEach(link=>{
+   const u=new URL(link.href);if(!(u.origin===location.origin&&u.pathname===new URL(registrationUrl,siteRoot).pathname))return
    if(link===book)return
    link.href=book.href
    const label=link.querySelector('span')
