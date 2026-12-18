@@ -1,0 +1,28 @@
+.manage .brief p{max-width:62ch}
+.manage .brief:before{background:url(../repeat.png) center / 210px;opacity:.09}
+.manage .brief{background:#0b0c0e}
+.manage .brief .deadline{color:#ffa799}
+.filters,.shareRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filters{margin:22px 0 -7px}
+.filters button{background:white;border:1px solid var(--line);font-size:14px;min-height:42px;padding:8px 14px;border-radius:22px}
+.filters button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.manage .card[hidden]{display:none}
+.manage .card{box-shadow:0 4px 14px #00000005}
+.manage .slots{margin:14px 0}
+.manage .remaining{margin:14px 0 18px;min-height:42px}
+.remaining strong{color:var(--ink)}
+.shareRow{justify-content:space-between;font-size:14px;font-weight:bold;margin:5px 0 -6px}
+.shareRow a{padding:10px 0}
+.manage .card summary{padding:4px 0}
+.manage .item b{min-width:0;max-width:100%}
+.manage .card [role=status]{background:#e2f5ee;color:#145d40;padding:12px;border-radius:7px}
+.manage .options summary{font-size:13px}
+#invitation{width:min(540px,94%);max-height:92dvh;border:0;border-top:6px solid var(--red);padding:clamp(16px,4vw,27px);border-radius:12px;color:var(--ink)}
+#invitation::backdrop{background:#090a0bc2}
+#invitation h2{font:normal 44px/1 Race,Impact,sans-serif;text-transform:uppercase;margin:12px 0}
+#invitation p{font-size:14px}
+#invitation textarea{width:100%;height:clamp(165px,40dvh,335px);resize:vertical;font:16px/1.45 Work,Arial,sans-serif;background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:14px;margin:15px 0;overflow-wrap:anywhere;display:block}
+#invitation [role=status]:not(:empty){margin-top:12px;color:#116849;font-weight:bold}
+@media(min-width:850px){.manage .card:only-child{width:100%;max-width:none;display:grid;grid-template-columns:1fr 1fr;column-gap:44px}.manage .card:only-child>*{grid-column:1}.manage .card:only-child .members{grid-column:2;grid-row:1 / span 6;align-self:start;margin:0;padding:0;border:0}.manage .card:only-child:not(:has(.members)){display:block;max-width:620px;margin:auto}}
+@media(max-width:600px){.manage .brief{padding:17px}.manage .brief p{font-size:14px}.filters button{font-size:13px;padding:8px 10px}.manage .heading{margin-bottom:16px}.manage .cards{margin-top:18px}.manage .remaining{min-height:0}}
+.missingBooking{max-width:620px;margin:12px auto}.missingBooking h1{font-size:clamp(36px,6vw,56px);margin-top:12px}.missingBooking p{font-size:16px;margin:16px 0}.missingBooking .primary{margin:8px 0}
